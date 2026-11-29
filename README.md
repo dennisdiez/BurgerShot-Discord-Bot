@@ -106,3 +106,15 @@ Teamkonten bleiben im Ordner `data/` erhalten.
 Als Admin wählst du unter einem Produkt **Löschen → Endgültig löschen**. Das funktioniert auch bei
 den ursprünglichen Artikeln. Die Preisangabe entfällt, die Discord-Preisliste und der Bestellbefehl
 aktualisieren sich automatisch und der Platz kann für ein anderes Produkt genutzt werden.
+
+Die öffentliche Preisliste erscheint als Discord-Embed. Erlaube dem Bot im Preiskanal zusätzlich
+**Links einbetten**. Eine bestehende Preisnachricht wird beim Neustart im selben Beitrag umgestellt.
+
+## Anzeigename, PLZ und Discord-Server ändern
+
+Öffne als Admin im Dashboard **Bot-Einstellungen**. Der Anzeigename erscheint im Dashboard, in
+Rechnungen und in der Discord-Preisliste. Die PLZ erscheint im Dashboard und in der Preisliste.
+Die Einstellungen werden in `data/` gespeichert und überschreiben die ursprüngliche `DISCORD_GUILD_ID`.
+Bei einem Serverwechsel muss der Bot auf dem neuen Discord-Server installiert sein. Wenn du dort
+automatische Preis- oder Statusmeldungen willst, ändere die jeweiligen Kanal-IDs im Hosting-Panel
+und starte neu. Der Anzeigename ändert den Namen in den Ausgaben und im Dashboard.
